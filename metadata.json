@@ -1,0 +1,6 @@
+{
+  "name": "UB Air – Eco Mongolia",
+  "description": "Цэвэр агаар – Эрүүл Монгол | Clean Air – Healthy Mongolia environmental monitoring platform for Ulaanbaatar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
